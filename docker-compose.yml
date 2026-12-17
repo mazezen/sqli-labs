@@ -1,0 +1,13 @@
+version: '3'
+
+services:
+  web:
+    container_name: sqli-labs
+    hostname: sqli-labs
+    build: .
+    ports:
+      - '127.0.0.1:1337:80'
+    volumes:
+      - ./src:/var/www/html
+      - ./logs:/var/log/apache2
+    stdin_open: true
